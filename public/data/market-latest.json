@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
-  "generatedAt": "2026-12-01T11:23:29.710Z",
+  "asOf": "2026-12-02",
+  "generatedAt": "2026-12-02T17:57:24.779Z",
   "status": {
     "isPartial": true,
     "message": "部分数据暂未更新，已保留最近一次成功数据。",
@@ -9,7 +9,7 @@
       "stooq": {
         "ok": false,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "更新失败，全部沿用旧值",
         "succeeded": [],
         "failed": [
@@ -20,7 +20,7 @@
       "fred": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "更新成功",
         "succeeded": [
           "VIX",
@@ -33,7 +33,7 @@
       "yahoo": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "更新成功",
         "succeeded": [
           "S&P 500 (^GSPC)",
@@ -44,7 +44,7 @@
       "treasury": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "本次未触发",
         "succeeded": [],
         "failed": []
@@ -52,7 +52,7 @@
       "alternative": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "更新成功",
         "succeeded": [
           "Crypto Fear & Greed"
@@ -62,7 +62,7 @@
       "manual": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-01T11:23:29.710Z",
+        "updatedAt": "2026-12-02T17:57:24.779Z",
         "message": "更新成功",
         "succeeded": [
           "CNN Fear & Greed",
@@ -75,71 +75,71 @@
   },
   "indices": {
     "sp500": {
-      "value": 7344.73,
-      "previous": 7297.4902,
-      "change": 47.2398,
-      "changePercent": 0.65,
-      "date": "2026-11-30",
+      "value": 7425.2002,
+      "previous": 7404.2002,
+      "change": 21,
+      "changePercent": 0.28,
+      "date": "2026-12-02",
       "source": "Yahoo Finance: ^GSPC",
       "stale": false
     },
     "nasdaq100": {
-      "value": 27065.4297,
-      "previous": 26726.3906,
-      "change": 339.0391,
-      "changePercent": 1.27,
-      "date": "2026-11-30",
+      "value": 27492.3359,
+      "previous": 27523.7695,
+      "change": -31.4336,
+      "changePercent": -0.11,
+      "date": "2026-12-02",
       "source": "Yahoo Finance: ^NDX",
       "stale": false
     }
   },
   "volatility": {
     "vix": {
-      "value": 23.81,
-      "previous": 26.8,
-      "change": -2.99,
-      "changePercent": -11.16,
-      "date": "2026-11-27",
+      "value": 19.26,
+      "previous": 21.96,
+      "change": -2.7,
+      "changePercent": -12.3,
+      "date": "2026-12-01",
       "source": "VIX",
       "stale": false
     },
     "vxn": {
-      "value": 33.34,
-      "previous": 38.53,
-      "change": -5.19,
-      "changePercent": -13.47,
-      "date": "2026-11-27",
+      "value": 27.26,
+      "previous": 30.46,
+      "change": -3.2,
+      "changePercent": -10.51,
+      "date": "2026-12-01",
       "source": "VXN",
       "stale": false
     }
   },
   "rates": {
     "us10y": {
-      "value": 4.94,
-      "previous": 0,
-      "change": 4.94,
-      "changePercent": null,
-      "date": "2026-11-27",
+      "value": 4.93,
+      "previous": 4.94,
+      "change": -0.01,
+      "changePercent": -0.2,
+      "date": "2026-11-30",
       "source": "10Y Treasury",
       "unit": "%",
       "stale": false
     },
     "us2y": {
-      "value": 4.69,
-      "previous": 0,
-      "change": 4.69,
-      "changePercent": null,
-      "date": "2026-11-27",
+      "value": 4.74,
+      "previous": 4.69,
+      "change": 0.05,
+      "changePercent": 1.07,
+      "date": "2026-11-30",
       "source": "2Y Treasury",
       "unit": "%",
       "stale": false
     },
     "yieldCurve2s10s": {
-      "value": 25,
-      "previous": 0,
-      "change": 25,
+      "value": 19,
+      "previous": 25,
+      "change": -6,
       "changePercent": null,
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "FRED",
       "unit": "bp",
       "stale": false
@@ -161,7 +161,7 @@
       "previous": 12,
       "change": 0,
       "changePercent": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "Alternative.me",
       "classification": "Extreme Fear",
       "stale": false
@@ -232,11 +232,11 @@
     "interpretation": "期权结构目前没有给出极端方向信号。若指数跌破 Put Wall，下方对冲压力可能放大；若突破 Call Wall，上方可能出现获利了结或做市商压制。"
   },
   "score": {
-    "value": 54,
+    "value": 56,
     "label": "中性",
     "level": "neutral",
     "drivers": [
-      "Nasdaq 100 风险偏好改善。",
+      "VIX 仍在可控区间。",
       "CNN Fear & Greed 处于相对均衡区间。",
       "Crypto Fear & Greed 偏恐惧。"
     ]
