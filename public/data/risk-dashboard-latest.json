@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07",
-  "generatedAt": "2026-12-08T07:59:20.111Z",
+  "asOf": "2026-12-08",
+  "generatedAt": "2026-12-08T11:43:38.175Z",
   "status": {
     "isPartial": false,
     "message": "所有风险模型数据源已成功更新。",
@@ -9,7 +9,7 @@
       "fred": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-08T07:59:20.111Z",
+        "updatedAt": "2026-12-08T11:43:38.175Z",
         "message": "更新成功",
         "succeeded": [
           "VIX (VIXCLS)",
@@ -24,7 +24,7 @@
       "yahoo": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-08T07:59:20.111Z",
+        "updatedAt": "2026-12-08T11:43:38.175Z",
         "message": "更新成功",
         "succeeded": [
           "VIX (^VIX)"
@@ -34,7 +34,7 @@
       "treasury": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-08T07:59:20.111Z",
+        "updatedAt": "2026-12-08T11:43:38.175Z",
         "message": "更新成功",
         "succeeded": [
           "10Y Treasury",
@@ -45,18 +45,18 @@
       "fallback": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-08T07:59:20.111Z",
+        "updatedAt": "2026-12-08T11:43:38.175Z",
         "message": "本次未触发",
         "succeeded": [],
         "failed": []
       }
     }
   },
-  "riskScore": 87,
-  "weightedZ": 1.906,
-  "rawWeightedZ": 1.906,
+  "riskScore": 86,
+  "weightedZ": 1.8385,
+  "rawWeightedZ": 1.8385,
   "crisisFlag": false,
-  "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.91",
+  "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.84",
   "riskLevel": "高恐慌",
   "posture": "高防御",
   "factors": [
@@ -64,30 +64,30 @@
       "id": "volatility",
       "name": "波动率风险",
       "source": "FRED: VIXCLS",
-      "rawValue": 23.26,
-      "rawDisplay": "23.26",
-      "rawStdDev": 3.7746,
-      "benchmarkValue": 18.4673,
-      "benchmarkDisplay": "18.47",
+      "rawValue": 22.26,
+      "rawDisplay": "22.26",
+      "rawStdDev": 3.7782,
+      "benchmarkValue": 18.4934,
+      "benchmarkDisplay": "18.49",
       "benchmarkLabel": "250日均值",
-      "riskValue": 23.26,
-      "riskBenchmarkValue": 18.4673,
-      "riskStdDev": 3.7746,
-      "rawZScore": 1.27,
-      "clippedZScore": 1.27,
-      "zScore": 1.27,
+      "riskValue": 22.26,
+      "riskBenchmarkValue": 18.4934,
+      "riskStdDev": 3.7782,
+      "rawZScore": 1,
+      "clippedZScore": 1,
+      "zScore": 1,
       "weight": 0.25,
-      "contribution": 0.32,
+      "contribution": 0.25,
       "riskLevel": "高风险",
-      "progress": 78,
-      "trend": "up",
+      "progress": 73,
+      "trend": "down",
       "window": "250 个交易日",
       "windowDays": 250,
       "note": "VIX 越高，市场隐含波动与避险需求越高。",
       "manualLabel": "VIX",
       "manualUnit": "",
       "manualStep": 0.01,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "stale": false
     },
     {
@@ -243,7 +243,7 @@
       "stale": false
     }
   },
-  "summary": "当前市场温度为 87/100，处于高恐慌区间。主要风险贡献来自信用、趋势、动能。该模型面向长期指数配置和逆向定投参考，强调分批执行、现金流稳定与风险纪律，不构成短线交易信号。",
+  "summary": "当前市场温度为 86/100，处于高恐慌区间。主要风险贡献来自信用、趋势、动能。该模型面向长期指数配置和逆向定投参考，强调分批执行、现金流稳定与风险纪律，不构成短线交易信号。",
   "model": {
     "formula": "clippedWeightedRiskZ = 0.25×VIX_z + 0.25×Credit_z + 0.15×YieldCurve_z + 0.15×Trend_z + 0.20×Momentum_z",
     "normalization": "RiskScore = crisisFlag ? 100 : min(99, max(1, round(50 + 50 × tanh(clippedWeightedRiskZ / 2))))",
