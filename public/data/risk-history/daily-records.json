@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:27:31.022Z",
+  "generatedAt": "2026-12-10T10:59:08.970Z",
   "source": "FRED daily historical series",
   "startDate": "2025-01-01",
-  "endDate": "2026-12-08",
+  "endDate": "2026-12-09",
   "records": [
     {
       "date": "2025-03-20",
@@ -18583,28 +18583,28 @@
     },
     {
       "date": "2026-12-08",
-      "riskScore": 87,
-      "weightedZ": 1.8845,
-      "clippedWeightedRiskZ": 1.8845,
-      "rawWeightedRiskZ": 1.8845,
+      "riskScore": 86,
+      "weightedZ": 1.847,
+      "clippedWeightedRiskZ": 1.847,
+      "rawWeightedRiskZ": 1.847,
       "sentiment": "高恐慌",
       "spxChange": 0.48,
       "ndxChange": 0.9,
       "vix": 21.83,
       "dcaMultiplier": 1.7,
       "crisisFlag": false,
-      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.88",
+      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.85",
       "debug": {
-        "clippedWeightedRiskZ": 1.8845,
-        "rawWeightedRiskZ": 1.8845,
+        "clippedWeightedRiskZ": 1.847,
+        "rawWeightedRiskZ": 1.847,
         "factors": {
           "volatility": {
             "rawZ": 0.88,
             "clippedZ": 0.88
           },
           "credit": {
-            "rawZ": 2.54,
-            "clippedZ": 2.54
+            "rawZ": 2.39,
+            "clippedZ": 2.39
           },
           "yieldCurve": {
             "rawZ": 2.09,
@@ -18620,7 +18620,50 @@
           }
         },
         "crisisFlag": false,
-        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.88"
+        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.85"
+      },
+      "source": "FRED"
+    },
+    {
+      "date": "2026-12-09",
+      "riskScore": 86,
+      "weightedZ": 1.8105,
+      "clippedWeightedRiskZ": 1.8105,
+      "rawWeightedRiskZ": 1.8105,
+      "sentiment": "高恐慌",
+      "spxChange": 0.01,
+      "ndxChange": 0.6,
+      "vix": 20.73,
+      "dcaMultiplier": 1.7,
+      "crisisFlag": false,
+      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.81",
+      "debug": {
+        "clippedWeightedRiskZ": 1.8105,
+        "rawWeightedRiskZ": 1.8105,
+        "factors": {
+          "volatility": {
+            "rawZ": 0.59,
+            "clippedZ": 0.59
+          },
+          "credit": {
+            "rawZ": 2.39,
+            "clippedZ": 2.39
+          },
+          "yieldCurve": {
+            "rawZ": 2.35,
+            "clippedZ": 2.35
+          },
+          "trend": {
+            "rawZ": 2.18,
+            "clippedZ": 2.18
+          },
+          "momentum": {
+            "rawZ": 1.93,
+            "clippedZ": 1.93
+          }
+        },
+        "crisisFlag": false,
+        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.81"
       },
       "source": "FRED"
     }
