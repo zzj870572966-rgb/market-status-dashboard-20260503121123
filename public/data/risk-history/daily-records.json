@@ -1,53 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:53:18.561Z",
+  "generatedAt": "2026-12-19T01:49:17.846Z",
   "source": "FRED daily historical series",
   "startDate": "2025-01-01",
-  "endDate": "2026-12-17",
+  "endDate": "2026-12-18",
   "records": [
-    {
-      "date": "2025-03-27",
-      "riskScore": 71,
-      "weightedZ": 0.9115,
-      "clippedWeightedRiskZ": 0.9115,
-      "rawWeightedRiskZ": 0.9115,
-      "sentiment": "恐慌",
-      "spxChange": -0.33,
-      "ndxChange": -0.59,
-      "vix": 18.69,
-      "dcaMultiplier": 1.3,
-      "crisisFlag": false,
-      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=0.91",
-      "debug": {
-        "clippedWeightedRiskZ": 0.9115,
-        "rawWeightedRiskZ": 0.9115,
-        "factors": {
-          "volatility": {
-            "rawZ": 0.53,
-            "clippedZ": 0.53
-          },
-          "credit": {
-            "rawZ": 0.97,
-            "clippedZ": 0.97
-          },
-          "yieldCurve": {
-            "rawZ": -1.57,
-            "clippedZ": -1.57
-          },
-          "trend": {
-            "rawZ": 2.08,
-            "clippedZ": 2.08
-          },
-          "momentum": {
-            "rawZ": 2.3,
-            "clippedZ": 2.3
-          }
-        },
-        "crisisFlag": false,
-        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=0.91"
-      },
-      "source": "FRED"
-    },
     {
       "date": "2025-03-28",
       "riskScore": 80,
@@ -18669,28 +18626,28 @@
     },
     {
       "date": "2026-12-17",
-      "riskScore": 87,
-      "weightedZ": 1.904,
-      "clippedWeightedRiskZ": 1.904,
-      "rawWeightedRiskZ": 1.9115,
+      "riskScore": 85,
+      "weightedZ": 1.754,
+      "clippedWeightedRiskZ": 1.754,
+      "rawWeightedRiskZ": 1.754,
       "sentiment": "高恐慌",
       "spxChange": 3.19,
       "ndxChange": 4.39,
       "vix": 20.38,
       "dcaMultiplier": 1.7,
       "crisisFlag": false,
-      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.91",
+      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.75",
       "debug": {
-        "clippedWeightedRiskZ": 1.904,
-        "rawWeightedRiskZ": 1.9115,
+        "clippedWeightedRiskZ": 1.754,
+        "rawWeightedRiskZ": 1.754,
         "factors": {
           "volatility": {
             "rawZ": 0.44,
             "clippedZ": 0.44
           },
           "credit": {
-            "rawZ": 3.03,
-            "clippedZ": 3
+            "rawZ": 2.4,
+            "clippedZ": 2.4
           },
           "yieldCurve": {
             "rawZ": 1.91,
@@ -18706,7 +18663,50 @@
           }
         },
         "crisisFlag": false,
-        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.91"
+        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.75"
+      },
+      "source": "FRED"
+    },
+    {
+      "date": "2026-12-18",
+      "riskScore": 82,
+      "weightedZ": 1.503,
+      "clippedWeightedRiskZ": 1.503,
+      "rawWeightedRiskZ": 1.503,
+      "sentiment": "高恐慌",
+      "spxChange": 1.46,
+      "ndxChange": 1.53,
+      "vix": 17.39,
+      "dcaMultiplier": 1.7,
+      "crisisFlag": false,
+      "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.5",
+      "debug": {
+        "clippedWeightedRiskZ": 1.503,
+        "rawWeightedRiskZ": 1.503,
+        "factors": {
+          "volatility": {
+            "rawZ": -0.35,
+            "clippedZ": -0.35
+          },
+          "credit": {
+            "rawZ": 2.4,
+            "clippedZ": 2.4
+          },
+          "yieldCurve": {
+            "rawZ": 1.96,
+            "clippedZ": 1.96
+          },
+          "trend": {
+            "rawZ": 1.51,
+            "clippedZ": 1.51
+          },
+          "momentum": {
+            "rawZ": 2.35,
+            "clippedZ": 2.35
+          }
+        },
+        "crisisFlag": false,
+        "crisisReason": "未触发危机级条件，rawWeightedRiskZ=1.5"
       },
       "source": "FRED"
     }
