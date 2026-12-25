@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23",
-  "generatedAt": "2026-12-24T02:59:29.107Z",
+  "asOf": "2026-12-24",
+  "generatedAt": "2026-12-25T02:52:13.596Z",
   "status": {
     "isPartial": true,
     "message": "部分数据暂未更新，已保留最近一次成功数据。",
@@ -9,7 +9,7 @@
       "stooq": {
         "ok": false,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "更新失败，全部沿用旧值",
         "succeeded": [],
         "failed": [
@@ -20,7 +20,7 @@
       "fred": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "更新成功",
         "succeeded": [
           "VIX",
@@ -33,7 +33,7 @@
       "yahoo": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "更新成功",
         "succeeded": [
           "S&P 500 (^GSPC)",
@@ -44,7 +44,7 @@
       "treasury": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "本次未触发",
         "succeeded": [],
         "failed": []
@@ -52,7 +52,7 @@
       "alternative": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "更新成功",
         "succeeded": [
           "Crypto Fear & Greed"
@@ -62,7 +62,7 @@
       "manual": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-24T02:59:29.107Z",
+        "updatedAt": "2026-12-25T02:52:13.596Z",
         "message": "更新成功",
         "succeeded": [
           "CNN Fear & Greed",
@@ -75,40 +75,40 @@
   },
   "indices": {
     "sp500": {
-      "value": 7378.4399,
-      "previous": 7318.0698,
-      "change": 60.3701,
-      "changePercent": 0.82,
-      "date": "2026-12-23",
+      "value": 7430.9302,
+      "previous": 7378.4399,
+      "change": 52.4903,
+      "changePercent": 0.71,
+      "date": "2026-12-24",
       "source": "Yahoo Finance: ^GSPC",
       "stale": false
     },
     "nasdaq100": {
-      "value": 27865.043,
-      "previous": 27528.2598,
-      "change": 336.7832,
-      "changePercent": 1.22,
-      "date": "2026-12-23",
+      "value": 28003.5117,
+      "previous": 27865.0391,
+      "change": 138.4726,
+      "changePercent": 0.5,
+      "date": "2026-12-24",
       "source": "Yahoo Finance: ^NDX",
       "stale": false
     }
   },
   "volatility": {
     "vix": {
-      "value": 17.35,
-      "previous": 17,
-      "change": 0.35,
-      "changePercent": 2.06,
-      "date": "2026-12-22",
+      "value": 15.68,
+      "previous": 17.35,
+      "change": -1.67,
+      "changePercent": -9.63,
+      "date": "2026-12-23",
       "source": "VIX",
       "stale": false
     },
     "vxn": {
-      "value": 23.72,
-      "previous": 22.7,
-      "change": 1.02,
-      "changePercent": 4.49,
-      "date": "2026-12-22",
+      "value": 21.07,
+      "previous": 23.72,
+      "change": -2.65,
+      "changePercent": -11.17,
+      "date": "2026-12-23",
       "source": "VXN",
       "stale": false
     }
@@ -157,11 +157,11 @@
       "stale": false
     },
     "cryptoFearGreed": {
-      "value": 13,
-      "previous": 10,
-      "change": 3,
+      "value": 15,
+      "previous": 13,
+      "change": 2,
       "changePercent": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Alternative.me",
       "classification": "Extreme Fear",
       "stale": false
@@ -232,12 +232,12 @@
     "interpretation": "期权结构目前没有给出极端方向信号。若指数跌破 Put Wall，下方对冲压力可能放大；若突破 Call Wall，上方可能出现获利了结或做市商压制。"
   },
   "score": {
-    "value": 60,
+    "value": 61,
     "label": "中性",
     "level": "neutral",
     "drivers": [
-      "Nasdaq 100 风险偏好改善。",
       "VIX 仍在可控区间。",
+      "VXN 显示科技股波动温和。",
       "CNN Fear & Greed 处于相对均衡区间。",
       "Crypto Fear & Greed 偏恐惧。"
     ]

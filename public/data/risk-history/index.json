@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:59:30.226Z",
+  "updatedAt": "2026-12-25T02:52:14.652Z",
   "items": [
     {
       "date": "2026-05-13",
@@ -1240,6 +1240,14 @@
       "riskScore": 77,
       "weightedZ": 1.189,
       "riskLevel": "高恐慌",
+      "partial": false
+    },
+    {
+      "date": "2026-12-24",
+      "path": "/data/risk-history/2026-12-24.json",
+      "riskScore": 74,
+      "weightedZ": 1.043,
+      "riskLevel": "恐慌",
       "partial": false
     }
   ]
