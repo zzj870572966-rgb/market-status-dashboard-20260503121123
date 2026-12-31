@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-29",
-  "generatedAt": "2026-12-30T03:11:21.331Z",
+  "asOf": "2026-12-30",
+  "generatedAt": "2026-12-31T03:17:38.178Z",
   "status": {
     "isPartial": true,
     "message": "部分数据暂未更新，已保留最近一次成功数据。",
@@ -9,7 +9,7 @@
       "stooq": {
         "ok": false,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "更新失败，全部沿用旧值",
         "succeeded": [],
         "failed": [
@@ -20,7 +20,7 @@
       "fred": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "更新成功",
         "succeeded": [
           "VIX",
@@ -33,7 +33,7 @@
       "yahoo": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "更新成功",
         "succeeded": [
           "S&P 500 (^GSPC)",
@@ -44,7 +44,7 @@
       "treasury": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "本次未触发",
         "succeeded": [],
         "failed": []
@@ -52,7 +52,7 @@
       "alternative": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "更新成功",
         "succeeded": [
           "Crypto Fear & Greed"
@@ -62,7 +62,7 @@
       "manual": {
         "ok": true,
         "partial": false,
-        "updatedAt": "2026-12-30T03:11:21.331Z",
+        "updatedAt": "2026-12-31T03:17:38.178Z",
         "message": "更新成功",
         "succeeded": [
           "CNN Fear & Greed",
@@ -75,71 +75,71 @@
   },
   "indices": {
     "sp500": {
-      "value": 7393.3999,
-      "previous": 7418.9702,
-      "change": -25.5703,
-      "changePercent": -0.34,
-      "date": "2026-12-29",
+      "value": 7331.4399,
+      "previous": 7393.3999,
+      "change": -61.96,
+      "changePercent": -0.84,
+      "date": "2026-12-30",
       "source": "Yahoo Finance: ^GSPC",
       "stale": false
     },
     "nasdaq100": {
-      "value": 27755.7695,
-      "previous": 27924.6309,
-      "change": -168.8614,
-      "changePercent": -0.6,
-      "date": "2026-12-29",
+      "value": 27555.1836,
+      "previous": 27755.7695,
+      "change": -200.5859,
+      "changePercent": -0.72,
+      "date": "2026-12-30",
       "source": "Yahoo Finance: ^NDX",
       "stale": false
     }
   },
   "volatility": {
     "vix": {
-      "value": 15.43,
-      "previous": 14.82,
-      "change": 0.61,
-      "changePercent": 4.12,
-      "date": "2026-12-28",
+      "value": 15.55,
+      "previous": 15.43,
+      "change": 0.12,
+      "changePercent": 0.78,
+      "date": "2026-12-29",
       "source": "VIX",
       "stale": false
     },
     "vxn": {
-      "value": 21.02,
-      "previous": 20.14,
-      "change": 0.88,
-      "changePercent": 4.37,
-      "date": "2026-12-28",
+      "value": 21.71,
+      "previous": 21.02,
+      "change": 0.69,
+      "changePercent": 3.28,
+      "date": "2026-12-29",
       "source": "VXN",
       "stale": false
     }
   },
   "rates": {
     "us10y": {
-      "value": 5.04,
-      "previous": 0,
-      "change": 5.04,
-      "changePercent": null,
-      "date": "2026-12-28",
+      "value": 5.07,
+      "previous": 5.04,
+      "change": 0.03,
+      "changePercent": 0.6,
+      "date": "2026-12-29",
       "source": "10Y Treasury",
       "unit": "%",
       "stale": false
     },
     "us2y": {
       "value": 4.85,
-      "previous": 0,
-      "change": 4.85,
-      "changePercent": null,
-      "date": "2026-12-28",
+      "previous": 4.85,
+      "change": 0,
+      "changePercent": 0,
+      "date": "2026-12-29",
       "source": "2Y Treasury",
       "unit": "%",
       "stale": false
     },
     "yieldCurve2s10s": {
-      "value": 19,
-      "previous": 0,
-      "change": 19,
+      "value": 22,
+      "previous": 19,
+      "change": 3,
       "changePercent": null,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "FRED",
       "unit": "bp",
       "stale": false
@@ -157,11 +157,11 @@
       "stale": false
     },
     "cryptoFearGreed": {
-      "value": 10,
-      "previous": 12,
-      "change": -2,
+      "value": 19,
+      "previous": 10,
+      "change": 9,
       "changePercent": null,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "Alternative.me",
       "classification": "Extreme Fear",
       "stale": false

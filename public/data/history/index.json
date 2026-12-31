@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:11:21.331Z",
+  "updatedAt": "2026-12-31T03:17:38.178Z",
   "items": [
     {
       "date": "2026-05-01",
@@ -1350,6 +1350,16 @@
       "nasdaq100": 27755.7695,
       "vix": 15.43,
       "cryptoFearGreed": 10,
+      "partial": true
+    },
+    {
+      "date": "2026-12-30",
+      "path": "/data/history/2026-12-30.json",
+      "score": 61,
+      "sp500": 7331.4399,
+      "nasdaq100": 27555.1836,
+      "vix": 15.55,
+      "cryptoFearGreed": 19,
       "partial": true
     }
   ]
